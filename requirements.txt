@@ -5,3 +5,5 @@ beautifulsoup4
 faiss-cpu
 numpy
 chromadb
+streamlit
+PyMuPDF
